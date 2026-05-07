@@ -76,7 +76,7 @@ My focus is **bare-metal firmware**, **automotive communication protocols**, and
 - Robust timeout handling when Node B response is lost
 - Tools: Embedded C · Keil uVision · Proteus simulation
 
-📁 See repo: [`can-parking-assistant`](./can-parking-assistant)
+📁 See repo: [`can-parking-assistant`](https://github.com/Akash-P-Embedded/can-parking-assistant)
 
 ---
 
@@ -85,8 +85,7 @@ My focus is **bare-metal firmware**, **automotive communication protocols**, and
 | Repo | Description | Stack |
 |------|-------------|-------|
 | [`can-parking-assistant`](./can-parking-assistant) | Dual-node CAN reverse parking system on LPC2129 | Embedded C · CAN · ARM7 |
-| [`embedded-protocols-lab`](./embedded-protocols-lab) | Register-level SPI, I2C, UART, CAN examples | Embedded C · ARM7 |
-| [`embedded-linux-notes`](./embedded-linux-notes) | Shell scripts, socket programs, driver concepts | C · Linux · Bash |
+
 
 ---
 
